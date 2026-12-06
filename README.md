@@ -116,6 +116,8 @@ Copy/paste works normally through the browser clipboard.
 
 ## Adding new models
 
+![Models & Updates: installed models per instance with sizes and update status, the "Add model" input and the Ollama runtime card](assets/models.png)
+
 Under **Models & Updates → Add model**, enter what you have:
 
 | Input | Example |
@@ -196,6 +198,8 @@ short question) and therefore off by default. Small local models make mistakes i
 commands before use.
 
 ## Knowledge base (RAG)
+
+![The Knowledge tab: add a source (website, git repository or local folder/PDF) with crawl depth and collection, and a test-search box](assets/knowledge.png)
 
 Indexed content does not change the model; it is searched on every question:
 
