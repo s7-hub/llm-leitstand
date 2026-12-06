@@ -1,0 +1,45 @@
+LLM-Leitstand – License Terms
+Copyright (c) 2026 s7-hub. All rights reserved.
+
+This work comprises the executable program "LLM-Leitstand" as well as the setup
+and start scripts and the documentation shipped in this repository (together
+"the Software"). The program's source code is not part of this release.
+
+The Software is protected by copyright. By using it you accept these terms.
+Unless agreed otherwise in writing, the following applies:
+
+1. Use
+   You are granted a simple, non-exclusive, non-transferable right to run and use
+   the unmodified binary on your own devices.
+
+2. No redistribution
+   The Software may not, in whole or in part, be passed on, published, rented,
+   lent, sold or otherwise made available to third parties without the prior
+   written consent of the rights holder.
+
+3. No modification
+   The Software may not be modified, translated, adapted or used to create
+   derivative works.
+
+4. No reverse engineering
+   You may not reverse engineer, decompile, disassemble or otherwise attempt to
+   reconstruct the source code or the underlying ideas and algorithms of the
+   binary, except to the extent that mandatory law expressly permits it.
+
+5. No warranty
+   The Software is provided "as is" and without any warranty, express or implied,
+   in particular without warranty of merchantability, fitness for a particular
+   purpose or non-infringement of third-party rights.
+
+6. Limitation of liability
+   The rights holder is not liable for damages of any kind arising from the use
+   or the inability to use the Software, except in cases of intent or gross
+   negligence or where liability is mandatory.
+
+7. Third-party components
+   The Software starts containers with the Ollama runtime and downloads language
+   models from the Ollama library as well as from Docker Hub and Hugging Face.
+   These components are not part of this release and are subject to the license
+   terms of their respective providers (see the respective model or project page).
+
+Contact for licensing inquiries: https://github.com/s7-hub

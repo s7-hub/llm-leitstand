@@ -1,0 +1,8 @@
+# Laufzeitdaten (Chats, Wissensbasis, Modelle, Konfiguration, Protokolle)
+daten/
+# Programmdatei: einrichten.sh lädt sie aus dem GitHub-Release
+bin/
+/llm-leitstand
+# Release-Dateien (Binary + SHA256SUMS). Gehören an ein GitHub-Release,
+# nicht in den Git-Baum.
+dist/
