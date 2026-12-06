@@ -7,6 +7,8 @@ updated and used through a web interface at `http://127.0.0.1:8765/`. Nothing go
 (`OLLAMA_NO_CLOUD=1`); all ports listen on 127.0.0.1 only. More models (e.g. Llama, Mistral, Phi)
 can be added, optionally in their own container.
 
+![The LLM-Leitstand chat view: instance sidebar with live RAM/VRAM/load gauges, model and prompt-template selectors, and a local offline chat](assets/screenshot.png)
+
 It is distributed as a **prebuilt binary**; the source code is not part of this release.
 
 > The name stays **LLM-Leitstand** (German for "control room"). The user interface is in English.
